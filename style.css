@@ -489,3 +489,12 @@ body.d-compact .lgrid .prog,body.d-fit .lgrid .prog{font-size:11px}
 /* BS・CS・WOWOW の表（深夜のページ。2026年11月16日） */
 :root{--a-sat:#5b6b8c;--c-sat:#e3e6ee}
 .st-SAT{background:var(--c-sat)}.st-SAT::before{background:var(--a-sat)}
+
+/* 絞り込み：局・再放送・前半後半・表示の密度を1つのボタンにしまい、押すと広がる（依頼者の指示。2026年12月14日） */
+.filt{margin-left:auto}
+.filt[open]{flex-basis:100%;margin-left:0}
+.filt summary{cursor:pointer;list-style:none;display:inline-block;font-size:13px;font-weight:700;color:var(--ink2);background:#fff;border:1px solid var(--rule);border-radius:999px;padding:3px 12px}
+.filt summary::-webkit-details-marker{display:none}
+.filt[open] summary{background:var(--ink2);color:#fff}
+.filt-body{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:8px}
+.filt-body .density{margin-left:0}
